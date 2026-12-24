@@ -2,10 +2,10 @@
 
 <img src=".github/media/RepoBanner.png" alt="Repository Banner" />
 
-# OneClient  |  OneLauncher
-The monorepo containing the code for OneLauncher, OneClient, and their core backend.
+# Frozmee
+A community-maintained Minecraft launcher fork based on the open-source OneLauncher / OneClient project.
 
-OneClient is a Minecraft client featuring fully 100% open-source components, offering many packaged and pre-configured mods in one click.
+Frozmee keeps the upstream project's core launcher functionality while developing its own branding and distribution. Original project attribution and licensing are retained; see [ATTRIBUTION.md](ATTRIBUTION.md) and [LICENSE](LICENSE).
 
 </div>
 
