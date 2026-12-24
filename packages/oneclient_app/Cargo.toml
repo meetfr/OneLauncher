@@ -98,12 +98,12 @@ winresource = "=0.1.31"
 
 [package.metadata.packager]
 product-name = "Frozmee"
-identifier = "org.polyfrost.OneClient"
+identifier = "org.frozmee.launcher"
 category = "Game"
-publisher = "Polyfrost Inc."
-copyright = "© 2026 Polyfrost Inc."
+publisher = "Frozmee"
+copyright = "© 2026 Frozmee"
 homepage = "https://polyfrost.org/projects/oneclient"
-long-description = "Frozmee is an open-source Minecraft launcher based on OneClient."
+long-description = "Frozmee is an open-source Minecraft launcher based on OneLauncher."
 formats = ["nsis", "app", "dmg", "deb", "appimage"]
 binaries = [{ path = "oneclient_app", main = true }]
 icons = [
