@@ -1,6 +1,6 @@
 [Desktop Entry]
-Name=OneClient
-Comment=Next-generation open source Minecraft launcher
+Name=Frozmee
+Comment=Frozmee Minecraft Launcher, based on OneClient
 Exec={{exec}}
 Icon={{icon}}
 Type=Application
