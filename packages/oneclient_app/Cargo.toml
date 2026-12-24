@@ -1,6 +1,6 @@
 [package]
 name = "oneclient_app"
-description = "OneClient Freya App"
+description = "Frozmee Minecraft Launcher, based on OneClient"
 version = { workspace = true }
 license = { workspace = true }
 edition = { workspace = true }
@@ -97,13 +97,13 @@ windows = { version = "=0.62.2", features = [
 winresource = "=0.1.31"
 
 [package.metadata.packager]
-product-name = "OneClient"
+product-name = "Frozmee"
 identifier = "org.polyfrost.OneClient"
 category = "Game"
 publisher = "Polyfrost Inc."
 copyright = "© 2026 Polyfrost Inc."
 homepage = "https://polyfrost.org/projects/oneclient"
-long-description = "Next-generation open source Minecraft launcher"
+long-description = "Frozmee is an open-source Minecraft launcher based on OneClient."
 formats = ["nsis", "app", "dmg", "deb", "appimage"]
 binaries = [{ path = "oneclient_app", main = true }]
 icons = [
