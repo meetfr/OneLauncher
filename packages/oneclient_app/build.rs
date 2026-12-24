@@ -5,10 +5,10 @@ fn main() {
         res.set_icon("icons/icon.ico");
 
         let version = env!("CARGO_PKG_VERSION");
-        res.set("CompanyName", "Polyfrost Inc.");
+        res.set("CompanyName", "Frozmee");
         res.set("ProductName", "Frozmee");
         res.set("FileDescription", "Frozmee Minecraft Launcher");
-        res.set("LegalCopyright", "© 2026 Polyfrost Inc.");
+        res.set("LegalCopyright", "© 2026 Frozmee");
         res.set("OriginalFilename", "oneclient_app.exe");
         res.set("InternalName", "oneclient_app");
         res.set("FileVersion", version);
